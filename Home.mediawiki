@@ -1,4 +1,4 @@
-''' CS1117a - Computer Programming '''
+''' Comp1117a - Computer Programming '''
 
 == Information ==
 Time
