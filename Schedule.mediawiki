@@ -1,0 +1,3 @@
+'''To obtain access for all materials below, please login to Moodle first.'''
+
+'''The schedule might change subject to class progress.'''
