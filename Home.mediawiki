@@ -2,10 +2,11 @@
 
 == Information ==
 Time
-
+* Mon 15:30 - 17:20
+* Thur 15:30 - 16:20
 
 Place
-* [http://www.adqa.hku.hk/exam/room/Facilities.htm?CBA CBA] - for lectures
+* [http://www.les.hku.hk/teaching-space/cbc CBC] - for lectures
 * HW 311 & 312 - for tutorials
 
 Mediums
