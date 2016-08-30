@@ -1,6 +1,6 @@
 ''' Comp1117a - Computer Programming '''
 
-== Information ==
+= Information =
 Time
 * Mon 15:30 - 17:20
 * Thur 15:30 - 16:20
@@ -10,7 +10,7 @@ Place
 * HW 311 & 312 - for tutorials
 
 Mediums
-* [http://moodle.hku.hk/course/view.php?id=35642 Moodle]
+* [http://moodle.hku.hk/course/view.php?id=44194 Moodle]
 
 Course instructor
 * Li-Yi WEI
@@ -23,12 +23,13 @@ Tutors
 Contact
 * Please ask course related questions via the Moodle discussion board, and email the teaching staff (c1117a at cs.hku.hk) only for personal matters.
 
-== Enrollment ==
+= Enrollment =
 
 The teaching staff is not authorized to approve course enrollment.
+(Really!)
 Please contact smitty and pto at cs.hku.hk for this matter.
 
-== Grading ==
+= Grading =
 * Continuous assessment (50%)
 ** 5 Assignments (25%)
 ** 1 Midterm (20%)
@@ -36,10 +37,10 @@ Please contact smitty and pto at cs.hku.hk for this matter.
 
 * Final exam (50%)
 
-== Reading ==
+= Reading =
 '''Problem Solving with C++''', (7,8,9)/E, by Walter Savitch, Pearson.
 
-== [[Schedule]] ==
+= [[Schedule]] =
 
 * [http://i.cs.hku.hk/~lywei/courses/cs1117-aut15/index.php?title=Schedule Schedule] from last year for reference
 * [https://intranet.cs.hku.hk/csintranet/contents/timetable/tt1617-1.pdf CS timetable 2016 Autumn]
