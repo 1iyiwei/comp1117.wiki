@@ -1,6 +1,6 @@
 ''' Comp1117a - Computer Programming '''
 
-= Information =
+= Information (autumn semester 2016) =
 Time
 * Mon 15:30 - 17:20
 * Thur 15:30 - 16:20
@@ -12,7 +12,7 @@ Place
 Mediums
 * [http://moodle.hku.hk/course/view.php?id=44194 Moodle]
 
-Tutors (i.e. the real boss who grade your stuff)
+Tutors (i.e. the real bosses who grade your stuff)
 * Jolly CHENG
 * Yifei ZOU
 * Jinxu ZHAO
