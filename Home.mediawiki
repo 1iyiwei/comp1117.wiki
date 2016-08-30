@@ -12,16 +12,15 @@ Place
 Mediums
 * [http://moodle.hku.hk/course/view.php?id=44194 Moodle]
 
-Course instructor
-* Li-Yi WEI
-
-Tutors
+Tutors (i.e. the real boss who grade your stuff)
 * Jolly CHENG
 * Yifei ZOU
 * Jinxu ZHAO
 
-Contact
-* Please ask course related questions via the Moodle discussion board, and email the teaching staff (c1117a at cs.hku.hk) only for personal matters.
+Prof
+* Li-Yi WEI
+
+Please use the Moodle discussion board for general questions, and email us only for private matters. 
 
 = Enrollment =
 
