@@ -11,18 +11,19 @@ Place
 
 Mediums
 * [http://moodle.hku.hk/course/view.php?id=35642 Moodle]
-** If you are not enrolled in the class, you can still access as a guest. Just go to [http://www.cs.hku.hk/programme/courses-offered.jsp here], click the link "COMP1117A", click "Non-enrolled student", and then login with your HKU Portal account.
 
 Course instructor
-* [http://www.liyiwei.org Li-Yi WEI]
-** [mailto:c1117a@cs.hku.hk email]
+* [mailto:c1117a@cs.hku.hk Li-Yi WEI]
 
 Tutors
+* [mailto:c1117a@cs.hku.hk Jolly Chen]
+* [mailto:c1117a@cs.hku.hk Zou Yifei]
+* [mailto:c1117a@cs.hku.hk Zhao Jinxu]
 
 == Enrollment ==
 
-The enrollment of this class is capped by the available computer lab room space.
-For those of you who could not enroll right now, please email me during the first week of the semester. We probably would not be able to make decisions before that.
+The teaching staff is not authorized to approve course enrollment.
+Please contact smitty and pto at cs.hku.hk for this matter.
 
 == Grading ==
 * Continuous assessment (50%)
