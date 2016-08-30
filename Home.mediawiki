@@ -15,12 +15,12 @@ Mediums
 Please ask course related questions via the Moodle discussion board, and email the teaching staff (c1117a at cs.hku.hk) only for personal matters.
 
 Course instructor
-* [Li-Yi Wei]
+* Li-Yi WEI
 
 Tutors
-* [Jolly Chen]
-* [Zou Yifei]
-* [Jinxu]
+* Jolly CHENG
+* Yifei ZOU
+* Jinxu ZHAO
 
 == Enrollment ==
 
