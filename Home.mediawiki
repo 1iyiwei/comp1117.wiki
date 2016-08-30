@@ -20,7 +20,7 @@ Tutors (i.e. the real bosses who grade your stuff)
 Prof
 * Li-Yi WEI
 
-Please use the Moodle discussion board for general questions, and email us (c1117a at cs.hku.hk) only for private matters. 
+For faster response, please use the Moodle discussion board for general questions, and email us (c1117a at cs.hku.hk) only for personal matters. 
 
 = Enrollment =
 
