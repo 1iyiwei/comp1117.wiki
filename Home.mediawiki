@@ -12,13 +12,15 @@ Place
 Mediums
 * [http://moodle.hku.hk/course/view.php?id=35642 Moodle]
 
+Please ask course related questions via the Moodle discussion board, and email the teaching staff (c1117a at cs.hku.hk) only for personal matters.
+
 Course instructor
-* [mailto:c1117a@cs.hku.hk Li-Yi Wei]
+* [Li-Yi Wei]
 
 Tutors
-* [mailto:c1117a@cs.hku.hk Jolly Chen]
-* [mailto:c1117a@cs.hku.hk Zou Yifei]
-* [mailto:c1117a@cs.hku.hk Zhao Jinxu]
+* [Jolly Chen]
+* [Zou Yifei]
+* [Jinxu]
 
 == Enrollment ==
 
