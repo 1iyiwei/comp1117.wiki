@@ -1,3 +1,157 @@
 '''To obtain access for all materials below, please login to Moodle first.'''
 
 '''The schedule might change subject to class progress.'''
+
+<!--Week 1-->
+=Introduction=
+'''Slides'''
+* [http://moodle.hku.hk/mod/resource/view.php?id=657947 pilot]
+* [http://moodle.hku.hk/mod/resource/view.php?id=657948 introduction]
+* [http://moodle.hku.hk/mod/resource/view.php?id=657949 basics]
+
+'''Reading'''
+* Savitch Chapter 1, 2
+
+'''Code'''
+* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample01]
+* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample02]
+
+<!--Week 3-->
+
+=Sep 14: Basics=
+
+'''Slides'''
+* [http://moodle.hku.hk/mod/resource/view.php?id=657949 basics]
+'''Reading'''
+* Savitch 2
+'''Code'''
+* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample02]
+
+=Sep 17 & 21: Conditional=
+
+'''Slides'''
+* [http://moodle.hku.hk/mod/resource/view.php?id=657953 conditional]
+'''Reading'''
+* Savitch 3.1-3.2
+'''Code'''
+* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample04]
+
+<!-- week 4 -->
+
+=Sep 24 & Oct 5: Function=
+'''Slides'''
+* [http://moodle.hku.hk/mod/resource/view.php?id=657955 function]
+
+'''Reading'''
+* Savitch 4
+'''Code'''
+* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample05]
+
+<!--Week5-->
+
+=Oct 8: String =
+'''Slides'''
+* [http://moodle.hku.hk/mod/resource/view.php?id=657957 string]
+
+'''Reading'''
+* Savitch 8.2
+
+'''Code'''
+* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample06]
+
+
+<!--Week6-->
+
+=Oct 19 & 22: Loops=
+'''Slides'''
+* [http://moodle.hku.hk/mod/resource/view.php?id=657959 loops]
+
+'''Reading'''
+* Savitch 3.2 - 3.4
+
+'''Code'''
+* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample07]
+
+<!--Week7-->
+
+=Oct 26 : File =
+'''Slides'''
+* [http://moodle.hku.hk/mod/resource/view.php?id=657960 file]
+
+'''Reading'''
+* Savitch 6.1 - 6.3
+
+'''Code'''
+* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample08]
+
+<!--Week8-->
+
+=Nov 2: Arrays =
+
+'''Slides'''
+* [http://moodle.hku.hk/mod/resource/view.php?id=657961 arrays]
+
+'''Reading'''
+* Savitch 7.1 - 7.4
+
+'''Code'''
+* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample09]
+
+= Nov 5 - 12: struct & class =
+
+'''Slides'''
+* [http://moodle.hku.hk/mod/resource/view.php?id=657963 struct]
+* [http://moodle.hku.hk/mod/resource/view.php?id=657964 class]
+
+'''Reading'''
+* Savitch 10.1 - 10.3
+* Savitch 11.1 - 11.3
+
+'''Code'''
+* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample10]
+* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample11]
+
+
+=Nov 16 - 19 : pointer =
+
+'''Slides'''
+* [http://moodle.hku.hk/mod/resource/view.php?id=657965 pointer]
+
+'''Reading'''
+* Savitch 9.1 - 9.2
+
+'''Code'''
+* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample13]
+
+=Nov 23: recursion =
+
+'''Slides'''
+* [http://moodle.hku.hk/mod/resource/view.php?id=657966 recursion]
+
+'''Reading'''
+* Savitch 14.1 - 14.3
+
+'''Code'''
+* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample12]
+
+=Nov 26: linked list =
+
+'''Slides'''
+* [http://moodle.hku.hk/mod/resource/view.php?id=657967 list]
+
+'''Reading'''
+* Savitch 13.1
+
+'''Code'''
+* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample14]
+
+=Nov 30: inheritance =
+
+'''Slides'''
+* [http://moodle.hku.hk/mod/resource/view.php?id=657970 inheritance]
+
+'''Reading'''
+* Savitch 15
+
+'''Code'''
+* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample15]
