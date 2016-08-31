@@ -4,7 +4,7 @@
 
 {| style= border="1"
 |-
-| week || lecture (Mon) CBC 3:30pm - 5:30pm || workshop (Thu) CBC/HW311-312 3:30pm - 4:20pm
+| week || lecture (Mon) 3:30pm - 5:30pm || workshop (Thu) 3:30pm - 4:20pm
 |-
 | 1 || [Sep 1] introduction || [Sep 5] workshop 1
 |-
