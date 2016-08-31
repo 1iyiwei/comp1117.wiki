@@ -2,7 +2,6 @@
 
 '''The schedule might change subject to class progress.'''
 
-<!--Week 1-->
 =Introduction=
 '''Slides'''
 * [http://moodle.hku.hk/mod/resource/view.php?id=657947 pilot]
@@ -16,9 +15,7 @@
 * [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample01]
 * [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample02]
 
-<!--Week 3-->
-
-=Sep 14: Basics=
+=Basics=
 
 '''Slides'''
 * [http://moodle.hku.hk/mod/resource/view.php?id=657949 basics]
@@ -27,7 +24,7 @@
 '''Code'''
 * [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample02]
 
-=Sep 17 & 21: Conditional=
+=Conditional=
 
 '''Slides'''
 * [http://moodle.hku.hk/mod/resource/view.php?id=657953 conditional]
@@ -36,9 +33,7 @@
 '''Code'''
 * [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample04]
 
-<!-- week 4 -->
-
-=Sep 24 & Oct 5: Function=
+=Function=
 '''Slides'''
 * [http://moodle.hku.hk/mod/resource/view.php?id=657955 function]
 
@@ -47,9 +42,7 @@
 '''Code'''
 * [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample05]
 
-<!--Week5-->
-
-=Oct 8: String =
+=String =
 '''Slides'''
 * [http://moodle.hku.hk/mod/resource/view.php?id=657957 string]
 
@@ -59,10 +52,7 @@
 '''Code'''
 * [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample06]
 
-
-<!--Week6-->
-
-=Oct 19 & 22: Loops=
+=Loops=
 '''Slides'''
 * [http://moodle.hku.hk/mod/resource/view.php?id=657959 loops]
 
@@ -72,9 +62,7 @@
 '''Code'''
 * [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample07]
 
-<!--Week7-->
-
-=Oct 26 : File =
+=File =
 '''Slides'''
 * [http://moodle.hku.hk/mod/resource/view.php?id=657960 file]
 
@@ -84,9 +72,7 @@
 '''Code'''
 * [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample08]
 
-<!--Week8-->
-
-=Nov 2: Arrays =
+=Arrays =
 
 '''Slides'''
 * [http://moodle.hku.hk/mod/resource/view.php?id=657961 arrays]
@@ -97,7 +83,7 @@
 '''Code'''
 * [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample09]
 
-= Nov 5 - 12: struct & class =
+= Struct & Class =
 
 '''Slides'''
 * [http://moodle.hku.hk/mod/resource/view.php?id=657963 struct]
@@ -112,7 +98,7 @@
 * [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample11]
 
 
-=Nov 16 - 19 : pointer =
+=Pointer =
 
 '''Slides'''
 * [http://moodle.hku.hk/mod/resource/view.php?id=657965 pointer]
@@ -123,7 +109,7 @@
 '''Code'''
 * [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample13]
 
-=Nov 23: recursion =
+=Recursion =
 
 '''Slides'''
 * [http://moodle.hku.hk/mod/resource/view.php?id=657966 recursion]
@@ -134,7 +120,7 @@
 '''Code'''
 * [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample12]
 
-=Nov 26: linked list =
+=Linked list =
 
 '''Slides'''
 * [http://moodle.hku.hk/mod/resource/view.php?id=657967 list]
@@ -145,7 +131,7 @@
 '''Code'''
 * [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample14]
 
-=Nov 30: inheritance =
+=Inheritance =
 
 '''Slides'''
 * [http://moodle.hku.hk/mod/resource/view.php?id=657970 inheritance]
