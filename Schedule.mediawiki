@@ -18,9 +18,9 @@
 |-
 | 6 || (Oct 6) loops || (Oct 10) workshop 4
 |-
-| 7 || (Oct 20) file || (Oct 24) array
+| 7 || (Oct 20) file || (Oct 24) midterm
 |-
-| 8 || (Oct 27) struct, class, and object || (Oct 31) midterm
+| 8 || (Oct 27) array || (Oct 31) struct, class, and object
 |-
 | 9 || (Nov 3) struct, class, and object || (Nov 7) workshop 5   
 |-
