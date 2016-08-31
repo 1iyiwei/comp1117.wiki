@@ -18,7 +18,7 @@
 |-
 | 6 || (Oct 6) workshop4 || (Oct 10) holiday
 |-
-| 7 || (Oct 20) midterm || (Oct 24) loops
+| 7 || (Oct 13) loops || (Oct 24) midterm
 |-
 | 8 || (Oct 27) file || (Oct 31) array
 |-
