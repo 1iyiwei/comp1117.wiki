@@ -4,140 +4,137 @@
 
 =Introduction=
 '''Slides'''
-* [http://moodle.hku.hk/mod/resource/view.php?id=657947 pilot]
-* [http://moodle.hku.hk/mod/resource/view.php?id=657948 introduction]
-* [http://moodle.hku.hk/mod/resource/view.php?id=657949 basics]
+* [http://moodle.hku.hk/mod/resource/view.php?id=847358 pilot]
+* [http://moodle.hku.hk/mod/resource/view.php?id=847359 introduction]
 
 '''Reading'''
 * Savitch Chapter 1, 2
 
 '''Code'''
-* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample01]
-* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample02]
+* [https://github.com/1iyiwei/comp1117/tree/master/src/sample01 sample01]
 
 =Basics=
 
 '''Slides'''
-* [http://moodle.hku.hk/mod/resource/view.php?id=657949 basics]
+* [http://moodle.hku.hk/mod/resource/view.php?id=847360 basics]
 '''Reading'''
 * Savitch 2
 '''Code'''
-* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample02]
+* [https://github.com/1iyiwei/comp1117/tree/master/src/sample02 sample02]
 
 =Conditional=
 
 '''Slides'''
-* [http://moodle.hku.hk/mod/resource/view.php?id=657953 conditional]
+* [http://moodle.hku.hk/mod/resource/view.php?id=847364 conditional]
 '''Reading'''
 * Savitch 3.1-3.2
 '''Code'''
-* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample04]
+* [https://github.com/1iyiwei/comp1117/tree/master/src/sample04 sample04]
 
 =Function=
 '''Slides'''
-* [http://moodle.hku.hk/mod/resource/view.php?id=657955 function]
+* [http://moodle.hku.hk/mod/resource/view.php?id=847366 function]
 
 '''Reading'''
 * Savitch 4
 '''Code'''
-* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample05]
+* [https://github.com/1iyiwei/comp1117/tree/master/src/sample05 sample05]
 
 =String =
 '''Slides'''
-* [http://moodle.hku.hk/mod/resource/view.php?id=657957 string]
+* [http://moodle.hku.hk/mod/resource/view.php?id=847368 string]
 
 '''Reading'''
 * Savitch 8.2
 
 '''Code'''
-* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample06]
+* [https://github.com/1iyiwei/comp1117/tree/master/src/sample06 sample06]
 
 =Loops=
 '''Slides'''
-* [http://moodle.hku.hk/mod/resource/view.php?id=657959 loops]
+* [http://moodle.hku.hk/mod/resource/view.php?id=847370 loops]
 
 '''Reading'''
 * Savitch 3.2 - 3.4
 
 '''Code'''
-* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample07]
+* [https://github.com/1iyiwei/comp1117/tree/master/src/sample07 sample07]
 
 =File =
 '''Slides'''
-* [http://moodle.hku.hk/mod/resource/view.php?id=657960 file]
+* [http://moodle.hku.hk/mod/resource/view.php?id=847371 file]
 
 '''Reading'''
 * Savitch 6.1 - 6.3
 
 '''Code'''
-* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample08]
+* [https://github.com/1iyiwei/comp1117/tree/master/src/sample08 sample08]
 
 =Arrays =
 
 '''Slides'''
-* [http://moodle.hku.hk/mod/resource/view.php?id=657961 arrays]
+* [http://moodle.hku.hk/mod/resource/view.php?id=847372 arrays]
 
 '''Reading'''
 * Savitch 7.1 - 7.4
 
 '''Code'''
-* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample09]
+* [https://github.com/1iyiwei/comp1117/tree/master/src/sample09 sample09]
 
 = Struct & Class =
 
 '''Slides'''
-* [http://moodle.hku.hk/mod/resource/view.php?id=657963 struct]
-* [http://moodle.hku.hk/mod/resource/view.php?id=657964 class]
+* [http://moodle.hku.hk/mod/resource/view.php?id=847374 struct]
+* [http://moodle.hku.hk/mod/resource/view.php?id=847375 class]
 
 '''Reading'''
 * Savitch 10.1 - 10.3
 * Savitch 11.1 - 11.3
 
 '''Code'''
-* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample10]
-* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample11]
-
+* [https://github.com/1iyiwei/comp1117/tree/master/src/sample10 sample10]
+* [https://github.com/1iyiwei/comp1117/tree/master/src/sample11 sample11]
 
 =Pointer =
 
 '''Slides'''
-* [http://moodle.hku.hk/mod/resource/view.php?id=657965 pointer]
+* [http://moodle.hku.hk/mod/resource/view.php?id=847376 pointer]
 
 '''Reading'''
 * Savitch 9.1 - 9.2
 
 '''Code'''
-* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample13]
+* [https://github.com/1iyiwei/comp1117/tree/master/src/sample13 sample13]
 
 =Recursion =
 
 '''Slides'''
-* [http://moodle.hku.hk/mod/resource/view.php?id=657966 recursion]
+* [http://moodle.hku.hk/mod/resource/view.php?id=847377 recursion]
 
 '''Reading'''
 * Savitch 14.1 - 14.3
 
 '''Code'''
-* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample12]
+* [https://github.com/1iyiwei/comp1117/tree/master/src/sample12 sample12]
 
 =Linked list =
 
 '''Slides'''
-* [http://moodle.hku.hk/mod/resource/view.php?id=657967 list]
+* [http://moodle.hku.hk/mod/resource/view.php?id=847378 list]
 
 '''Reading'''
 * Savitch 13.1
 
 '''Code'''
-* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample14]
+* [https://github.com/1iyiwei/comp1117/tree/master/src/sample14 sample14]
 
 =Inheritance =
 
 '''Slides'''
-* [http://moodle.hku.hk/mod/resource/view.php?id=657970 inheritance]
+* [http://moodle.hku.hk/mod/resource/view.php?id=847380 inheritance]
 
 '''Reading'''
 * Savitch 15
 
 '''Code'''
-* [http://moodle.hku.hk/mod/folder/view.php?id=658085 sample15]
+* [https://github.com/1iyiwei/comp1117/tree/master/src/sample14 sample15]
