@@ -4,31 +4,31 @@
 
 {| style= border="1"
 |-
-| week || (Mon) 3:30pm - 5:30pm || (Thu) 3:30pm - 4:20pm
+| week || (Thu) 3:30pm - 4:20pm || (Mon) 3:30pm - 5:20pm
 |-
-| 1 || (Sep 1) introduction || (Sep 5) workshop 1
+| 1 || (Sep 1) introduction || (Sep 5) basics
 |-
-| 2 || (Sep 8) basics || (Sep 12) conditional 
+| 2 || (Sep 8) workshop1 || (Sep 12) conditional 
 |-
-| 3 || (Sep 15) function || (Sep 19) workshop2
+| 3 || (Sep 15) workshop2 || (Sep 19) function
 |-
-| 4 || (Sep 22) function || (Sep 26) workshop 3
+| 4 || (Sep 22) workshop3 || (Sep 26) function
 |-
-| 5 || (Sep 29) string || (Oct 3) holiday
+| 5 || (Sep 29) string || (Oct 3) string
 |-
-| 6 || (Oct 6) loops || (Oct 10) workshop 4
+| 6 || (Oct 6) workshop4 || (Oct 10) loops
 |-
-| 7 || (Oct 20) file || (Oct 24) midterm
+| 7 || (Oct 20) midterm || (Oct 24) file
 |-
 | 8 || (Oct 27) array || (Oct 31) struct, class, and object
 |-
-| 9 || (Nov 3) struct, class, and object || (Nov 7) workshop 5   
+| 9 || (Nov 3) workshop 5  || (Nov 7) struct, class, and object
 |-
-| 10 || (Nov 10) pointers  || (Nov 14) workshop 6 
+| 10 || (Nov 10) workshop 6  || (Nov 14) pointers 
 |-
-| 11 || (Nov 17) recursion, linked list || (Nov 21) workshop 7
+| 11 || (Nov 17) workshop 7 || (Nov 21) recursion, linked list
 |-
-| 12 || (Nov 24) inheritance || (Nov 28) inheritance/review
+| 12 || (Nov 24) workshop 8 || (Nov 28) inheritance
 |}
 
 
