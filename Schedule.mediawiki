@@ -2,6 +2,36 @@
 
 '''The schedule might change subject to class progress.'''
 
+{| style= border="1"
+|-
+| week || lecture (Mon) CBC 3:30pm - 5:30pm || workshop (Thu) CBC/HW311-312 3:30pm - 4:20pm
+|-
+| 1 || [Sep 1] introduction || [Sep 5] workshop 1
+|-
+| 2 || [Sep 8] basics || [Sep 12] conditional 
+|-
+| 3 || [Sep 15] function || [Sep 19] workshop2
+|-
+| 4 || [Sep 22] function || [Sep 26] workshop 3
+|-
+| 5 || [Sep 29] string || [Oct 3] holiday
+|-
+| 6 || [Oct 6] loops || [Oct 10] workshop 4
+|-
+| 7 || [Oct 20] file || [Oct 24] array
+|-
+| 8 || [Oct 27] struct, class, and object || [Oct 31] midterm (LE4)
+|-
+| 9 || [Nov 3] struct, class, and object || [Nov 7] workshop 5   
+|-
+| 10 || [Nov 10] pointers  || [Nov 14] workshop 6 
+|-
+| 11 || [Nov 17] recursion, linked list || [Nov 21] workshop 7
+|-
+| 12 || [Nov 24] inheritance || [Nov 28] inheritance/review
+|}
+
+
 =Introduction=
 '''Slides'''
 * [http://moodle.hku.hk/mod/resource/view.php?id=847358 pilot]
