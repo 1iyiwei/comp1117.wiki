@@ -8,15 +8,15 @@
 |-
 | 1 || (Sep 1) introduction || (Sep 5) basics
 |-
-| 2 || (Sep 8) workshop1 || (Sep 12) conditional 
+| 2 || (Sep 8) workshop 1 || (Sep 12) conditional 
 |-
-| 3 || (Sep 15) workshop2 || (Sep 19) function
+| 3 || (Sep 15) workshop 2 || (Sep 19) function
 |-
-| 4 || (Sep 22) workshop3 || (Sep 26) function
+| 4 || (Sep 22) workshop 3 || (Sep 26) function
 |-
 | 5 || (Sep 29) string || (Oct 3) string
 |-
-| 6 || (Oct 6) workshop4 || (Oct 10) holiday
+| 6 || (Oct 6) workshop 4 || (Oct 10) holiday
 |-
 | 7 || (Oct 13) loops || (Oct 24) file
 |-
