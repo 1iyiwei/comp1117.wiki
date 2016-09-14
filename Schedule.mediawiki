@@ -10,11 +10,11 @@
 |-
 | 2 || (Sep 8) workshop 1 || (Sep 12) conditional 
 |-
-| 3 || (Sep 15) workshop 2 || (Sep 19) function
+| 3 || (Sep 15) workshop 2 || (Sep 19) conditional
 |-
-| 4 || (Sep 22) workshop 3 || (Sep 26) function
+| 4 || (Sep 22) function || (Sep 26) function
 |-
-| 5 || (Sep 29) string || (Oct 3) string
+| 5 || (Sep 29) workshop3 || (Oct 3) string
 |-
 | 6 || (Oct 6) workshop 4 || (Oct 10) holiday
 |-
