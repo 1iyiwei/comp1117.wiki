@@ -14,11 +14,11 @@
 |-
 | 4 || (Sep 22) function || (Sep 26) function
 |-
-| 5 || (Sep 29) workshop3 || (Oct 3) string
+| 5 || (Sep 29) workshop 3 || (Oct 3) string
 |-
-| 6 || (Oct 6) workshop 4 || (Oct 10) holiday
+| 6 || (Oct 6) loops || (Oct 10) holiday
 |-
-| 7 || (Oct 13) loops || (Oct 24) file
+| 7 || (Oct 13) workshop 4 || (Oct 24) file
 |-
 | 8 || (Oct 27) midterm || (Oct 31) array
 |-
