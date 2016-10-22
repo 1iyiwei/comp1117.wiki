@@ -85,7 +85,7 @@
 * [http://moodle.hku.hk/mod/resource/view.php?id=847370 loops]
 
 '''Reading'''
-* Savitch 3.2 - 3.4
+* Savitch 3.3 - 3.4
 
 '''Code'''
 * [https://github.com/1iyiwei/comp1117/tree/master/src/sample07 sample07]
