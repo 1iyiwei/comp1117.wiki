@@ -75,7 +75,7 @@
 * [http://moodle.hku.hk/mod/resource/view.php?id=847368 string]
 
 '''Reading'''
-* Savitch 8.2
+* Savitch 8.1 - 8.2
 
 '''Code'''
 * [https://github.com/1iyiwei/comp1117/tree/master/src/sample06 sample06]
