@@ -119,7 +119,7 @@
 
 '''Reading'''
 * Savitch 10.1 - 10.3
-* Savitch 11.1 - 11.3
+* Savitch 11.1 - 11.4
 
 '''Code'''
 * [https://github.com/1iyiwei/comp1117/tree/master/src/sample10 sample10]
