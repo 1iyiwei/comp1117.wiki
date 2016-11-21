@@ -26,9 +26,9 @@
 |-
 | 10 || (Nov 10) class and object  || (Nov 14) pointers 
 |-
-| 11 || (Nov 17) workshop 6 || (Nov 21) recursion, linked list
+| 11 || (Nov 17) workshop 6 || (Nov 21) pointers, recursion
 |-
-| 12 || (Nov 24) workshop 7 || (Nov 28) inheritance
+| 12 || (Nov 24) workshop 7 || (Nov 28) linked list, inheritance
 |}
 
 
